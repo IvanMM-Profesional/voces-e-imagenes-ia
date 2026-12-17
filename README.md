@@ -16,7 +16,7 @@ Código privado; este repositorio es un escaparate.
 
 ## Vídeo
 
-[▶ Ver la demostración completa (59 s, MP4)](docs/video/voces-e-imagenes-ia.mp4)
+[▶ Ver la demostración completa (59 s)](https://ivanmm-profesional.github.io/voces-e-imagenes-ia/docs/video/voces-e-imagenes-ia.mp4) · [MP4 en el repositorio](docs/video/voces-e-imagenes-ia.mp4)
 
 ## Capturas
 
