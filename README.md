@@ -1,6 +1,6 @@
 # Voces e imágenes con IA local
 
-> *Two local desktop studios: synthetic voice generation and image and video generation, running on your own GPU with commercially licensed models and full licence traceability for every output.*
+> *Dos estudios de escritorio en local, uno de voces sintéticas y otro de imagen y vídeo, que funcionan en tu propia tarjeta gráfica con modelos de licencia comercial y trazabilidad completa de la licencia de cada resultado.*
 
 ![Demostración: de la idea a las imágenes, en local](docs/demo.gif)
 
@@ -25,7 +25,7 @@ Código privado; este repositorio es un escaparate.
 | ![Guion](docs/capturas/01-voces-guion.png) | ![Resultado de voz](docs/capturas/02-voces-resultado.png) |
 | *Estudio de Voces: el guion listo para leer con «Voz demo», una voz sintética diseñada en local que no es de ninguna persona.* | *El audio generado, con su forma de onda, sus subtítulos .srt y el control de calidad que regenera los fragmentos cortados.* |
 | ![Licencias](docs/capturas/03-voces-licencias.png) | ![Imágenes](docs/capturas/04-imagenes-prompt-y-resultado.png) |
-| *Modo comercial: solo se usan motores cuya licencia permite el uso comercial, con su fecha de comprobación.* | *Estudio de Imágenes: un modelo local convierte una idea en español en un prompt detallado y se generan dos variantes.* |
+| *Modo comercial: solo se usan motores cuya licencia permite el uso comercial, con su fecha de comprobación.* | *Estudio de Imágenes: un modelo local convierte una idea en español en una descripción detallada y se generan dos variantes.* |
 | ![Imagen a vídeo](docs/capturas/05-imagen-a-video-borrador.png) | |
 | *Imagen a vídeo: la imagen elegida se convierte en un clip de 5 s.* | |
 
@@ -47,20 +47,20 @@ Demostración con una voz sintética creada para la ocasión y una idea neutra. 
   - con el modo comercial solo se usan motores que lo permiten;
   - cada audio se guarda con una ficha: motor, modelo, licencia, origen de la voz y ajustes.
 - **Estudio de Imágenes:**
-  - la idea se escribe en español y un modelo de lenguaje local la reescribe como prompt, que la persona revisa antes de generar;
+  - la idea se escribe en español y un modelo de lenguaje local la reescribe como descripción detallada, que la persona revisa antes de generar;
   - genera imágenes desde texto o a partir de imágenes de referencia;
   - también anima una imagen como vídeo, reescala vídeos y crea avatares que hablan con un audio del Estudio de Voces.
 - **Todo en local, una tarea pesada a la vez:**
   - solo hay un modelo grande en la gráfica;
   - la cola se pausa si la GPU se calienta demasiado o falta memoria;
-  - cada resultado guarda su prompt, su semilla y sus tiempos para poder repetirlo.
+  - cada resultado guarda su descripción, su semilla y sus tiempos para poder repetirlo.
 
 ## Tecnologías
 
 - **Base:** Python, Gradio y PyTorch con CUDA.
 - **Voz:** Chatterbox (MIT), Qwen3-TTS (Apache 2.0) y faster-whisper para los subtítulos.
 - **Imagen y vídeo:** ComfyUI en modo API con Z-Image Turbo, FLUX.2 klein 4B, Wan 2.2, HuMo y Real-ESRGAN, todos con licencias que permiten uso comercial.
-- **Modelo de lenguaje local:** Ollama con Gemma 4 para mejorar los prompts.
+- **Modelo de lenguaje local:** Ollama con Gemma 4 para mejorar las descripciones.
 - **Audio y vídeo:** ffmpeg.
 
 ---
